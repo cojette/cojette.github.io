@@ -6,9 +6,9 @@ categories: [Data, Concepts]
 tags: [데이터, AI, LLM, MMM, Marketing Mix Model, 마케팅, KOSIS, 공공 데이터, 건설, data]
 ---
 
-![](https://cojette.wordpress.com/wp-content/uploads/2026/12/image.png)
-
 ## MMM Revisited
+
+![](https://cojette.wordpress.com/wp-content/uploads/2026/12/image.png)
 
 베이지안 추론은 개념도 안 익숙하고 직관적이지 않으며 이해하기도 어렵다. 그러다보니 참 좋은 개념임에도 불구하고 실무에 사용하기는 다소 어려운 면이 있었다. 의사 결정을 하려면 일단 이에 대한 이해가 선행되어야 하기에... 그래서 내가 할 수 있는 것은 이에 대해 많이 떠드는 것 뿐이었다. 
 관련하여 예전에 [MMM](https://cojette.github.io/tags/mmm/)에 대해 이런저런 포스팅을 했었지만, MMM은 유용하지만 다소 어려운 모델이다. 그래서 여러 시각화와 조금이나마 쉽게 쓸 수 있는 도구들이 등장하긴 했지만 그래도 손이 많이 가는 것은 어쩔 수 없었다. 
